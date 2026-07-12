@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>和泉ロングライフ合同会社 | 訪問介護・福祉用具貸与販売 | 和泉市・泉州地域</title>
+<meta name="description" content="和泉ロングライフ合同会社。訪問介護(ケアステーション池上)と福祉用具貸与・販売(和泉ロングライフケアサプライ)を運営。和泉市を中心に泉州地域で、日本語・英語・中国語対応の地域密着サービスを提供します。">
+<meta name="keywords" content="和泉市 訪問介護,福祉用具貸与,福祉用具販売,岸和田市 訪問介護,車椅子レンタル 大阪,介護ベッド レンタル,泉州地域 介護">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --green: #1B6B4A;
+  --green-light: #E8F4EF;
+  --green-mid: #2D8A61;
+  --warm-white: #F7F5F0;
+  --off-white: #FAFAF8;
+  --text-primary: #1A1A1A;
+  --text-secondary: #6B6B6B;
+  --text-tertiary: #9B9B9B;
+  --border: #E5E3DE;
+  --orange: #E8692A;
+  --orange-light: #FCEEE5;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+  color: var(--text-primary);
+  background: #fff;
+  font-size: 16px;
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* NAV */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 24px;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 60px;
+}
+.nav-logo { font-size: 14px; font-weight: 700; color: var(--green); letter-spacing: .02em; text-decoration: none; }
+.nav-logo span { display: block; font-size: 10px; font-weight: 400; color: var(--text-tertiary); letter-spacing: .04em; }
+.nav-links { display: flex; align-items: center; gap: 22px; }
+.nav-links a { font-size: 13px; color: var(--text-secondary); text-decoration: none; transition: color .2s; }
+.nav-links a:hover { color: var(--green); }
+.nav-mobile-btn { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
+.nav-mobile-btn span { display: block; width: 22px; height: 2px; background: var(--text-primary); margin: 4px 0; transition: .3s; }
+.mobile-menu {
+  display: none; position: fixed; top: 60px; left: 0; right: 0; bottom: 0;
+  background: rgba(255,255,255,.97); backdrop-filter: blur(12px);
+  z-index: 99; padding: 40px 32px; flex-direction: column; gap: 24px; overflow-y: auto;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a { font-size: 18px; color: var(--text-primary); text-decoration: none; font-weight: 400; padding: 8px 0; border-bottom: 1px solid var(--border); }
+
+/* HERO */
+.hero { background: var(--warm-white); display: flex; align-items: center; justify-content: center; text-align: center; padding: 96px 24px 80px; }
+.hero-inner { max-width: 760px; }
+.hero-eyebrow {
+  font-size: 12px; letter-spacing: .16em; color: var(--green);
+  text-transform: uppercase; font-weight: 500; margin-bottom: 28px;
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+}
+.hero-eyebrow::before, .hero-eyebrow::after { content: ''; display: block; width: 32px; height: 1px; background: var(--green); }
+.hero h1 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(28px, 5.2vw, 50px);
+  font-weight: 600; line-height: 1.5; color: var(--text-primary);
+  margin-bottom: 24px; letter-spacing: -.01em;
+}
+.hero h1 em { color: var(--green); font-style: normal; }
+.hero-sub { font-size: 16px; color: var(--text-secondary); line-height: 1.9; margin-bottom: 40px; font-weight: 300; max-width: 560px; margin-left: auto; margin-right: auto; }
+.hero-badges { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 8px; }
+.hero-badge {
+  background: #fff; border: 1px solid var(--border);
+  border-radius: 14px; padding: 14px 20px; text-align: left;
+  font-size: 12px; color: var(--text-secondary); min-width: 240px;
+}
+.hero-badge b { display: block; font-size: 14px; color: var(--text-primary); font-weight: 500; margin-bottom: 4px; }
+
+/* SECTIONS */
+section { padding: 88px 24px; }
+.section-inner { max-width: 1000px; margin: 0 auto; }
+.section-eyebrow { font-size: 11px; letter-spacing: .14em; color: var(--green); text-transform: uppercase; font-weight: 500; margin-bottom: 16px; }
+.section-title { font-family: 'Noto Serif JP', serif; font-size: clamp(24px, 3.6vw, 36px); font-weight: 600; line-height: 1.5; margin-bottom: 18px; color: var(--text-primary); }
+.section-body { font-size: 15px; color: var(--text-secondary); line-height: 1.9; max-width: 600px; }
+
+/* BUSINESS DIVIDER */
+.biz-divider {
+  display: flex; align-items: center; gap: 20px; margin-bottom: 48px;
+  padding: 20px 28px; border-radius: 16px; background: var(--warm-white);
+}
+.biz-divider-icon {
+  width: 56px; height: 56px; border-radius: 14px; background: var(--green);
+  color: #fff; display: flex; align-items: center; justify-content: center;
+  font-size: 24px; flex-shrink: 0;
+}
+.biz-divider-name { font-size: 20px; font-weight: 600; margin-bottom: 4px; }
+.biz-divider-meta { font-size: 12px; color: var(--text-secondary); }
+
+/* CARD GRIDS */
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 40px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 40px; }
+.info-card { border: 1px solid var(--border); border-radius: 16px; padding: 28px 26px; background: #fff; }
+.info-card-title { font-size: 15px; font-weight: 500; margin-bottom: 10px; }
+.info-card-body { font-size: 13.5px; color: var(--text-secondary); line-height: 1.85; }
+
+/* WORRIES */
+.worries-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1px; background: var(--border);
+  border: 1px solid var(--border); border-radius: 16px; overflow: hidden;
+  margin-top: 40px;
+}
+.worry-item { background: #fff; padding: 24px 26px; font-size: 14px; display: flex; gap: 12px; align-items: flex-start; }
+.worry-check { color: var(--green); font-weight: 700; flex-shrink: 0; }
+
+/* PRODUCT GRID */
+.product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-top: 40px; }
+.product-item {
+  border: 1px solid var(--border); border-radius: 14px; padding: 20px 12px; text-align: center;
+  font-size: 13px; color: var(--text-secondary);
+}
+.product-icon { font-size: 26px; margin-bottom: 10px; }
+
+/* REASONS */
+.reasons-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 40px; }
+.reason-card { background: var(--warm-white); border-radius: 18px; padding: 32px 26px; }
+.reason-num { font-size: 30px; font-weight: 700; color: var(--green); line-height: 1; margin-bottom: 14px; font-family: 'Noto Serif JP', serif; }
+.reason-title { font-size: 16px; font-weight: 500; margin-bottom: 10px; line-height: 1.5; }
+.reason-body { font-size: 13.5px; color: var(--text-secondary); line-height: 1.85; }
+
+/* FLOW */
+.flow-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0; margin-top: 40px; position: relative; }
+.flow-step { padding: 24px 20px; text-align: center; position: relative; }
+.flow-step:not(:last-child)::after { content: '→'; position: absolute; right: -6px; top: 44px; font-size: 18px; color: var(--border); }
+.flow-num { width: 42px; height: 42px; border-radius: 50%; background: var(--green); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700; margin: 0 auto 14px; }
+.flow-title { font-size: 14.5px; font-weight: 500; margin-bottom: 6px; }
+.flow-desc { font-size: 12.5px; color: var(--text-secondary); line-height: 1.7; }
+
+/* RATE TABLE */
+.rate-table { width: 100%; border-collapse: collapse; margin-top: 24px; font-size: 14px; }
+.rate-table th, .rate-table td { padding: 14px 16px; border: 1px solid var(--border); text-align: left; }
+.rate-table th { background: var(--warm-white); font-weight: 500; width: 40%; }
+.diff-table { width: 100%; border-collapse: collapse; margin-top: 24px; font-size: 13.5px; }
+.diff-table th, .diff-table td { padding: 16px; border: 1px solid var(--border); text-align: left; vertical-align: top; }
+.diff-table th { background: var(--green); color: #fff; font-weight: 500; }
+
+/* NOTICE BANNER */
+.notice-banner {
+  background: var(--orange-light); border-radius: 16px; padding: 28px 30px; margin-top: 48px;
+  display: flex; gap: 16px; align-items: flex-start;
+}
+.notice-banner-icon { font-size: 22px; flex-shrink: 0; }
+.notice-banner-title { font-size: 14.5px; font-weight: 500; margin-bottom: 6px; color: var(--text-primary); }
+.notice-banner-body { font-size: 13.5px; color: var(--text-secondary); line-height: 1.85; }
+
+/* LANG */
+.lang-section { background: var(--green); color: #fff; }
+.lang-title { font-family: 'Noto Serif JP', serif; font-size: clamp(22px, 3.6vw, 32px); font-weight: 600; margin-bottom: 14px; line-height: 1.5; }
+.lang-sub { font-size: 15px; opacity: .85; margin-bottom: 32px; line-height: 1.9; max-width: 560px; }
+.lang-grid { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; }
+.lang-pill { background: rgba(255,255,255,.15); border: 1px solid rgba(255,255,255,.3); border-radius: 100px; padding: 9px 20px; font-size: 13.5px; font-weight: 500; }
+.lang-foot { font-size: 13px; opacity: .75; }
+
+/* FAQ */
+.faq-group-title { font-size: 14px; font-weight: 500; color: var(--green); margin: 40px 0 4px; }
+.faq-group-title:first-of-type { margin-top: 24px; }
+.faq-list { max-width: 720px; }
+.faq-item { border-top: 1px solid var(--border); padding: 20px 0; cursor: pointer; }
+.faq-item:last-child { border-bottom: 1px solid var(--border); }
+.faq-q { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; font-size: 15px; font-weight: 500; }
+.faq-icon { width: 22px; height: 22px; border-radius: 50%; background: var(--green-light); color: var(--green); display: flex; align-items: center; justify-content: center; font-size: 15px; flex-shrink: 0; transition: transform .3s; line-height: 1; }
+.faq-a { font-size: 14px; color: var(--text-secondary); line-height: 1.9; margin-top: 12px; display: none; }
+.faq-item.open .faq-a { display: block; }
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+
+/* CONTACT */
+.contact-bg { background: var(--warm-white); }
+.contact-box { max-width: 640px; margin: 0 auto; text-align: center; }
+.contact-phone { font-size: clamp(32px, 7vw, 48px); font-weight: 700; color: var(--green); letter-spacing: -.02em; margin: 18px 0 8px; font-family: 'Noto Serif JP', serif; }
+.contact-hours { font-size: 13.5px; color: var(--text-tertiary); margin-bottom: 8px; }
+.contact-email { font-size: 14px; color: var(--text-secondary); }
+.contact-jigyosho { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 32px; }
+.contact-jigyosho span { background: #fff; border: 1px solid var(--border); border-radius: 100px; padding: 8px 18px; font-size: 12px; color: var(--text-secondary); }
+
+/* FOOTER */
+footer { background: var(--text-primary); color: rgba(255,255,255,.7); padding: 56px 24px 32px; }
+.footer-inner { max-width: 1000px; margin: 0 auto; }
+.footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-bottom: 40px; }
+.footer-brand-name { font-size: 16px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+.footer-brand-info { font-size: 13px; line-height: 2; color: rgba(255,255,255,.6); }
+.footer-col-title { font-size: 12px; font-weight: 500; color: rgba(255,255,255,.4); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 16px; }
+.footer-links { list-style: none; }
+.footer-links li { margin-bottom: 10px; }
+.footer-links a { font-size: 14px; color: rgba(255,255,255,.6); text-decoration: none; transition: color .2s; }
+.footer-links a:hover { color: #fff; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.1); padding-top: 24px; font-size: 12px; color: rgba(255,255,255,.35); }
+
+/* FLOATING PHONE */
+.float-cta { position: fixed; bottom: 24px; right: 24px; z-index: 90; }
+.float-btn { width: 56px; height: 56px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 22px; text-decoration: none; box-shadow: 0 4px 16px rgba(0,0,0,.15); transition: transform .2s; background: var(--green); color: #fff; }
+.float-btn:hover { transform: scale(1.08); }
+
+@media (max-width: 700px) {
+  section { padding: 64px 20px; }
+  nav { padding: 0 16px; }
+  .nav-links { display: none; }
+  .nav-mobile-btn { display: block; }
+  .flow-step:not(:last-child)::after { display: none; }
+  .float-cta { bottom: 16px; right: 16px; }
+  .biz-divider { flex-direction: column; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    和泉ロングライフ合同会社
+    <span>訪問介護・福祉用具貸与販売</span>
+  </a>
+  <div class="nav-links">
+    <a href="#about">会社概要</a>
+    <a href="#kaigo">訪問介護</a>
+    <a href="#yougu">福祉用具</a>
+    <a href="#faq">よくある質問</a>
+    <a href="#contact">お問い合わせ</a>
+  </div>
+  <button class="nav-mobile-btn" id="mobileBtn" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">会社概要</a>
+  <a href="#kaigo" onclick="closeMobile()">訪問介護サービス</a>
+  <a href="#yougu" onclick="closeMobile()">福祉用具貸与・販売</a>
+  <a href="#faq" onclick="closeMobile()">よくある質問</a>
+  <a href="#contact" onclick="closeMobile()" style="color:var(--green);font-weight:500">お問い合わせ</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">和泉市 · 岸和田市 · 泉大津市 · 堺市南区 · 泉州地域</div>
+    <h1>住み慣れた場所で、<br><em>自分らしく、安心して暮らすために。</em></h1>
+    <p class="hero-sub">和泉ロングライフ合同会社は、訪問介護と福祉用具のプロフェッショナルとして、泉州地域の皆さまの暮らしを支えます。地域密着で顔の見える関係を大切に、日本語・英語・中国語での対応も可能です。</p>
+    <div class="hero-badges">
+      <div class="hero-badge">
+        <b>訪問介護サービス</b>
+        ケアステーション池上<br>事業所番号 2770505291
+      </div>
+      <div class="hero-badge">
+        <b>福祉用具貸与・販売</b>
+        和泉ロングライフケアサプライ<br>事業所番号 2770506109
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-eyebrow">会社概要</div>
+    <h2 class="section-title">泉州地域に根ざした、<br>ふたつの介護サービス</h2>
+    <p class="section-body">和泉ロングライフ合同会社は、居宅を中心とした介護サービスを2つの事業として展開しています。訪問介護でご自宅での暮らしを支え、福祉用具でその暮らしをより安全で快適なものにする。ふたつの専門性を組み合わせ、地域の皆さまに寄り添います。</p>
+    <div class="grid-3">
+      <div class="info-card">
+        <div class="info-card-title">地域密着</div>
+        <div class="info-card-body">泉州地域に根ざし、顔の見える関係を大切にしたサポートを行っています。</div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-title">迅速対応</div>
+        <div class="info-card-body">ご相談から最短即日〜翌日で対応。急なご相談にもできる限り迅速にお応えします。</div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-title">多言語対応</div>
+        <div class="info-card-body">日本語・英語・中国語でのコミュニケーションが可能なスタッフが在籍しています。</div>
+      </div>
+    </div>
+    <div class="grid-2" style="margin-top:16px">
+      <div class="info-card">
+        <div class="info-card-title">会社情報</div>
+        <div class="info-card-body">
+          和泉ロングライフ合同会社<br>
+          大阪府和泉市池上町3丁目14番96号<br>
+          TEL/FAX：0725-90-6472<br>
+          E-mail：info.i-long-life@gol.com<br>
+          営業時間：9:00〜18:00（年中無休 ※年末年始除く）
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-title">運営事業</div>
+        <div class="info-card-body">
+          訪問介護　ケアステーション池上<br>
+          事業所番号：2770505291<br><br>
+          福祉用具貸与・販売　和泉ロングライフケアサプライ<br>
+          事業所番号：2770506109
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KAIGO -->
+<section id="kaigo" style="background:var(--off-white)">
+  <div class="section-inner">
+    <div class="biz-divider">
+      <div class="biz-divider-icon">🏠</div>
+      <div>
+        <div class="biz-divider-name">訪問介護サービス　ケアステーション池上</div>
+        <div class="biz-divider-meta">事業所番号 2770505291　｜　対応エリア：泉州地域</div>
+      </div>
+    </div>
+    <div class="section-eyebrow">Visiting Care</div>
+    <h2 class="section-title">ご自宅での暮らしを、<br>専門スタッフがサポート</h2>
+    <p class="section-body">住み慣れたご自宅で、その人らしい生活を続けられるように。経験豊富な有資格スタッフが、身体介護から生活援助まで丁寧にサポートします。</p>
+
+    <div class="grid-3">
+      <div class="info-card">
+        <div class="info-card-title">身体介護</div>
+        <div class="info-card-body">食事・入浴・排泄・更衣の介助など、身体に直接触れるケアを行います。</div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-title">生活援助</div>
+        <div class="info-card-body">掃除・洗濯・買い物・調理など、日常生活のサポートを行います。</div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-title">通院等乗降介助</div>
+        <div class="info-card-body">通院の付き添いや送迎サポートを行います。</div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-title">その他のサポート</div>
+        <div class="info-card-body">服薬確認・見守りなど、ご状況に応じた対応が可能です。</div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-title">スタッフ体制・資格</div>
+        <div class="info-card-body">介護福祉士、実務者研修修了者、初任者研修修了者など、経験豊富な有資格者が対応します。</div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-title">多言語対応</div>
+        <div class="info-card-body">日本語・英語・中国語でのコミュニケーションに対応するスタッフが在籍しています。</div>
+      </div>
+    </div>
+
+    <h3 style="font-size:18px;font-weight:500;margin-top:64px;margin-bottom:8px">ご利用開始までの流れ</h3>
+    <div class="flow-steps">
+      <div class="flow-step">
+        <div class="flow-num">1</div>
+        <div class="flow-title">相談</div>
+        <div class="flow-desc">お電話・メールにてお気軽にご相談ください。</div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">2</div>
+        <div class="flow-title">ご面談・アセスメント</div>
+        <div class="flow-desc">ご自宅に訪問し、ご希望や生活状況を伺います。</div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">3</div>
+        <div class="flow-title">ケアプランの作成</div>
+        <div class="flow-desc">ケアマネジャーと連携し、最適なプランをご提案します。</div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">4</div>
+        <div class="flow-title">サービス開始</div>
+        <div class="flow-desc">ご自宅での生活を丁寧にサポートいたします。</div>
+      </div>
+    </div>
+
+    <div class="notice-banner">
+      <div class="notice-banner-icon">🤝</div>
+      <div>
+        <div class="notice-banner-title">ケアマネジャーの皆さまへ</div>
+        <div class="notice-banner-body">ご紹介いただいた利用者様には、迅速・丁寧に対応いたします。いつでもお気軽にご相談ください。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- YOUGU -->
+<section id="yougu">
+  <div class="section-inner">
+    <div class="biz-divider">
+      <div class="biz-divider-icon">🦽</div>
+      <div>
+        <div class="biz-divider-name">福祉用具貸与・販売　和泉ロングライフケアサプライ</div>
+        <div class="biz-divider-meta">事業所番号 2770506109　｜　2026年7月1日サービス開始　｜　介護保険利用可能（自己負担1割〜3割）</div>
+      </div>
+    </div>
+    <div class="section-eyebrow">Welfare Equipment</div>
+    <h2 class="section-title">住み慣れたご自宅に、<br>最適な福祉用具を</h2>
+    <p class="section-body">介護ベッド、車いす、歩行器など、お体や住環境に合わせて最適な福祉用具をご提案。福祉用具専門相談員が選定から納品・アフターフォローまでしっかりサポートします。</p>
+
+    <h3 style="font-size:17px;font-weight:500;margin-top:56px;margin-bottom:8px">このようなお悩みありませんか</h3>
+    <div class="worries-grid">
+      <div class="worry-item"><span class="worry-check">✓</span>ベッドからの起き上がりがつらい</div>
+      <div class="worry-item"><span class="worry-check">✓</span>歩行が不安で転倒が心配</div>
+      <div class="worry-item"><span class="worry-check">✓</span>入浴やトイレの動作が大変</div>
+      <div class="worry-item"><span class="worry-check">✓</span>介護する家族の負担を減らしたい</div>
+      <div class="worry-item"><span class="worry-check">✓</span>退院後の生活に不安がある</div>
+      <div class="worry-item"><span class="worry-check">✓</span>どんな用具を選べばいいか分からない</div>
+    </div>
+
+    <h3 style="font-size:17px;font-weight:500;margin-top:56px;margin-bottom:8px">取扱商品（一例）</h3>
+    <div class="product-grid">
+      <div class="product-item"><div class="product-icon">🛏️</div>介護ベッド</div>
+      <div class="product-item"><div class="product-icon">🦽</div>車いす</div>
+      <div class="product-item"><div class="product-icon">🚶</div>歩行器・歩行車</div>
+      <div class="product-item"><div class="product-icon">🪜</div>手すり</div>
+      <div class="product-item"><div class="product-icon">🚽</div>ポータブルトイレ</div>
+      <div class="product-item"><div class="product-icon">🛁</div>入浴用品</div>
+      <div class="product-item"><div class="product-icon">🛡️</div>床ずれ予防マットレス</div>
+      <div class="product-item"><div class="product-icon">🛒</div>シルバーカー</div>
+      <div class="product-item"><div class="product-icon">🦯</div>杖</div>
+      <div class="product-item"><div class="product-icon">📐</div>スロープ</div>
+      <div class="product-item"><div class="product-icon">🤲</div>移乗補助具</div>
+      <div class="product-item"><div class="product-icon">📦</div>排泄用品・介護用品各種</div>
+    </div>
+
+    <h3 style="font-size:17px;font-weight:500;margin-top:56px;margin-bottom:8px">私たちが選ばれる5つの理由</h3>
+    <div class="reasons-grid">
+      <div class="reason-card">
+        <div class="reason-num">01</div>
+        <div class="reason-title">福祉用具専門相談員が対応</div>
+        <div class="reason-body">身体状況や生活環境に合わせて、最適な福祉用具をご提案します。</div>
+      </div>
+      <div class="reason-card">
+        <div class="reason-num">02</div>
+        <div class="reason-title">介護保険利用をサポート</div>
+        <div class="reason-body">申請や手続きも分かりやすくご説明します。</div>
+      </div>
+      <div class="reason-card">
+        <div class="reason-num">03</div>
+        <div class="reason-title">ケアマネジャーと連携</div>
+        <div class="reason-body">ケアプランに基づいた、安心してご利用いただける体制です。</div>
+      </div>
+      <div class="reason-card">
+        <div class="reason-num">04</div>
+        <div class="reason-title">納品・設置・調整まで対応</div>
+        <div class="reason-body">設置場所や使い方まで丁寧に説明し、安全にご利用いただけます。</div>
+      </div>
+      <div class="reason-card">
+        <div class="reason-num">05</div>
+        <div class="reason-title">導入後も定期フォロー</div>
+        <div class="reason-body">使用状況を確認し、必要に応じて見直しや交換もご提案します。</div>
+      </div>
+    </div>
+
+    <h3 style="font-size:17px;font-weight:500;margin-top:56px;margin-bottom:8px">ご利用の流れ</h3>
+    <div class="flow-steps">
+      <div class="flow-step">
+        <div class="flow-num">1</div>
+        <div class="flow-title">無料相談</div>
+        <div class="flow-desc">お電話またはメールにてご相談ください。</div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">2</div>
+        <div class="flow-title">ご自宅訪問・ヒアリング</div>
+        <div class="flow-desc">専門相談員が訪問し、生活状況や身体状況を伺います。</div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">3</div>
+        <div class="flow-title">最適な福祉用具をご提案</div>
+        <div class="flow-desc">ご予算やご希望に沿って複数の商品をご案内します。</div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">4</div>
+        <div class="flow-title">納品・設置・使い方説明</div>
+        <div class="flow-desc">お届け・設置・調整まで丁寧に対応し、使い方も説明します。</div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">5</div>
+        <div class="flow-title">アフターフォロー</div>
+        <div class="flow-desc">ご利用状況を確認し、必要に応じて見直しや交換もご提案します。</div>
+      </div>
+    </div>
+    <p style="font-size:13px;color:var(--text-tertiary);margin-top:16px">※ご相談から最短即日〜翌日でお届け・設置が可能です（在庫状況等による）。</p>
+
+    <h3 style="font-size:17px;font-weight:500;margin-top:56px;margin-bottom:8px">保険適用で安心（レンタルの場合）</h3>
+    <p class="section-body" style="max-width:100%">介護保険を利用して、1割〜3割のご負担でレンタルが可能です。</p>
+    <table class="rate-table">
+      <tr><th>1割負担</th><td>月額1,000円〜</td></tr>
+      <tr><th>2割負担</th><td>月額2,000円〜</td></tr>
+      <tr><th>3割負担</th><td>月額3,000円〜</td></tr>
+    </table>
+    <p style="font-size:12.5px;color:var(--text-tertiary);margin-top:10px">※上記は利用者負担の目安です。品目やサービスにより異なります。</p>
+
+    <h3 style="font-size:17px;font-weight:500;margin-top:56px;margin-bottom:8px">貸与と販売の違い</h3>
+    <table class="diff-table">
+      <tr>
+        <th style="width:20%">貸与（レンタル）</th>
+        <td>介護保険対象。繰り返し利用が想定されるものが対象で、定期的な点検・メンテナンス付きで安心です。<br>（例）特殊寝台、車椅子、歩行器、手すり など</td>
+      </tr>
+      <tr>
+        <th>販売</th>
+        <td>特定福祉用具販売の対象。入浴・排泄など直接肌に触れるものが対象で、購入費の9割〜7割が保険給付されます。<br>（例）シャワーチェア、入浴補助用具、ポータブルトイレ など</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<!-- LANG -->
+<section class="lang-section">
+  <div class="section-inner">
+    <div class="lang-title">多言語対応で、<br>すべてのご家族をサポートします。</div>
+    <p class="lang-sub">日本語・英語・中国語でのコミュニケーションが可能です。言語の不安がある方も、安心してご相談ください。泉州地域に根ざしたスタッフが、顔の見える関係を大切にサポートします。</p>
+    <div class="lang-grid">
+      <div class="lang-pill">日本語</div>
+      <div class="lang-pill">English</div>
+      <div class="lang-pill">中文</div>
+    </div>
+    <div class="lang-foot">訪問介護・福祉用具、いずれのご相談も多言語で対応いたします。</div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-inner">
+    <div class="section-eyebrow">よくある質問</div>
+    <h2 class="section-title">よくいただくご質問</h2>
+
+    <div class="faq-group-title">訪問介護について</div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <div class="faq-q">急に介護が必要になった場合、すぐに対応してもらえますか？<div class="faq-icon">+</div></div>
+        <div class="faq-a">状況によっては即日対応が可能です。まずはお電話にてご相談ください（0725-90-6472）。ケアマネジャーとの調整が必要な場合でも、迅速に対応いたします。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">料金はどのくらいかかりますか？<div class="faq-icon">+</div></div>
+        <div class="faq-a">介護保険を利用した場合、自己負担は1〜3割です。サービスの種類・時間によって費用が異なりますので、詳しくはお問い合わせください。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">対応エリアを教えてください。<div class="faq-icon">+</div></div>
+        <div class="faq-a">和泉市を中心に、岸和田市・泉大津市・堺市南区・その他周辺地域に対応しています。エリア外の場合もまずはご相談ください。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">英語・中国語での対応は本当にできますか？<div class="faq-icon">+</div></div>
+        <div class="faq-a">はい。日本語・英語・中国語に対応できるスタッフが在籍しています。問い合わせの時点から多言語でご対応いたします。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">ヘルパーを変更することはできますか？<div class="faq-icon">+</div></div>
+        <div class="faq-a">担当スタッフとの相性が合わない場合は、遠慮なくご相談ください。ご要望に応じてスタッフの変更に対応します。</div>
+      </div>
+    </div>
+
+    <div class="faq-group-title">福祉用具について</div>
+    <div class="faq-list" id="faqList2">
+      <div class="faq-item">
+        <div class="faq-q">福祉用具のレンタルと購入、どちらを選べばいいですか？<div class="faq-icon">+</div></div>
+        <div class="faq-a">車椅子や介護ベッドなど繰り返し利用するものはレンタル（貸与）、入浴・排泄など直接肌に触れるものは購入（販売）が基本です。福祉用具専門相談員が状況に応じてご提案します。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">要介護認定を受けていなくても相談できますか？<div class="faq-icon">+</div></div>
+        <div class="faq-a">はい、ご相談いただけます。まだ認定を受けていない方や、ケアマネジャーが決まっていない方も、地域包括支援センターと連携しながらご案内します。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">レンタル中に故障や不具合があった場合はどうすればいいですか？<div class="faq-icon">+</div></div>
+        <div class="faq-a">お電話にてご連絡ください。点検・交換に伺います。レンタル品は定期的なメンテナンスも行っておりますので、安心してご利用いただけます。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">福祉用具の返却はどうすればいいですか？<div class="faq-icon">+</div></div>
+        <div class="faq-a">こちらから引き取りに伺いますので、梱包などのご準備は不要です。お電話にてご連絡いただくだけで手配いたします。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">どのくらいの期間で届きますか？<div class="faq-icon">+</div></div>
+        <div class="faq-a">ご相談から最短即日〜翌日でお届け・設置が可能です（在庫状況等による）。お急ぎの場合はその旨をお伝えください。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-bg" id="contact">
+  <div class="section-inner">
+    <div class="contact-box">
+      <div class="section-eyebrow">お問い合わせ</div>
+      <h2 class="section-title">まずは、お電話ください。</h2>
+      <p style="font-size:15px;color:var(--text-secondary);line-height:1.9">訪問介護・福祉用具、どちらのご相談も、まずはお気軽にお電話ください。</p>
+      <div class="contact-phone">0725-90-6472</div>
+      <div class="contact-hours">受付時間　9:00〜18:00（年中無休 ※年末年始除く）</div>
+      <div class="contact-email">info.i-long-life@gol.com</div>
+      <div class="contact-jigyosho">
+        <span>訪問介護　事業所番号 2770505291</span>
+        <span>福祉用具貸与・販売　事業所番号 2770506109</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">和泉ロングライフ合同会社</div>
+        <div class="footer-brand-info">
+          〒594-0083<br>
+          大阪府和泉市池上町3丁目14番96号<br>
+          TEL/FAX：0725-90-6472<br>
+          E-mail：info.i-long-life@gol.com
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">訪問介護</div>
+        <div class="footer-brand-info">
+          ケアステーション池上<br>
+          事業所番号：2770505291
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">福祉用具貸与・販売</div>
+        <div class="footer-brand-info">
+          和泉ロングライフケアサプライ<br>
+          事業所番号：2770506109
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">ページ内リンク</div>
+        <ul class="footer-links">
+          <li><a href="#about">会社概要</a></li>
+          <li><a href="#kaigo">訪問介護</a></li>
+          <li><a href="#yougu">福祉用具</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 和泉ロングライフ合同会社</div>
+  </div>
+</footer>
+
+<div class="float-cta">
+  <a href="tel:0725906472" class="float-btn" title="電話で相談">
+    <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+  </a>
+</div>
+
+<script>
+const mobileBtn = document.getElementById('mobileBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+function closeMobile() { mobileMenu.classList.remove('open'); }
+mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+
+document.querySelectorAll('.faq-item').forEach(item => {
+  item.querySelector('.faq-q').addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    item.classList.toggle('open', !isOpen);
+  });
+});
+</script>
+</body>
+</html>
